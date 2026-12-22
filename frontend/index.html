@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AURA — Academic Rules Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<div class="shell">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-mark">A<span>✦</span></div><div><b>AURA</b><small>ACADEMIC INTELLIGENCE</small></div></div>
+  <div class="side-label">WORKSPACE</div>
+  <button class="nav active" data-view="chat"><span>◈</span> AI Assistant</button>
+  <button class="nav" data-view="insights"><span>▦</span> Knowledge Base</button>
+  <div class="side-bottom"><div class="status-dot"></div><div><b>System status</b><small id="sideStatus">Connecting…</small></div></div>
+  <div class="version">GENesis AI 1.0 · HACKATHON BUILD</div>
+</aside>
+<main class="main">
+<header><div><div class="eyebrow">KLH · Y25 B.TECH REGULATIONS</div><h1>Academic Rules <em>Assistant</em></h1></div><div class="top-right"><span class="live"><i></i> LIVE WORKSPACE</span><div class="avatar">AI</div></div></header>
+<section class="hero" id="hero">
+ <div class="hero-copy"><div class="pill">✦ &nbsp; YOUR REGULATIONS, UNDERSTOOD</div><h2>Clarity for every<br><span>academic decision.</span></h2><p>Ask questions about attendance, grading, examinations and academic progression. Get answers grounded in official regulations, with page-level evidence.</p></div>
+ <div class="hero-art"><div class="orbit orbit1"></div><div class="orbit orbit2"></div><div class="core">A<span>✦</span></div><div class="float-card fc1">⌁ &nbsp; Semantic retrieval</div><div class="float-card fc2">✓ &nbsp; Source grounded</div><div class="float-card fc3"># &nbsp; Page citations</div></div>
+</section>
+<section class="chat-panel" id="chatPanel">
+ <div class="panel-head"><div class="bot-icon">✦</div><div><b>AURA Assistant</b><small>Answers are generated from retrieved regulation passages</small></div><span class="secure">● GROUNDED MODE</span></div>
+ <div class="messages" id="messages"><div class="message assistant"><div class="bubble"><b>Welcome! I'm AURA.</b><br>Ask me about KLH academic regulations. I retrieve relevant passages and show their PDF pages so you can verify every answer.<div class="welcome-note">Tip: Try one of the suggested questions below to explore the assistant.</div></div></div></div>
+ <div class="suggestions"><button>What is the minimum attendance required?</button><button>How does absolute grading work?</button><button>What are the rules for branch change?</button></div>
+ <form id="askForm" class="composer"><input id="question" autocomplete="off" placeholder="Ask about an academic rule…" required minlength="3"><button type="submit" id="sendBtn">Ask AURA <span>↗</span></button></form>
+ <div class="composer-foot"><span>↳ Responses are limited to indexed document evidence.</span><span>AI can make mistakes. Verify cited pages.</span></div>
+</section>
+<section class="knowledge hidden" id="insightsPanel"><div class="section-title"><div><div class="eyebrow">DOCUMENT INTELLIGENCE</div><h2>Knowledge base</h2><p>Manage the regulations document and inspect indexing status.</p></div><button class="primary" id="ingestBtn">↻ &nbsp; Index regulations PDF</button></div><div class="stats"><div class="stat"><small>INDEXED CHUNKS</small><b id="chunkCount">—</b><span>Searchable passages</span></div><div class="stat"><small>DOCUMENT STATUS</small><b id="pdfStatus">Checking</b><span>KLH_Document.pdf</span></div><div class="stat"><small>LANGUAGE MODEL</small><b>Gemma</b><span>Local Ollama runtime</span></div></div><div class="info-card"><div class="info-icon">⌘</div><div><b>How AURA works</b><p>PDF extraction → page-aware chunking → semantic embeddings → ChromaDB retrieval → grounded LLM response → section and page evidence.</p></div></div><div id="ingestMessage" class="ingest-message"></div></section>
+<footer>BUILT FOR GENesis AI 1.0 <span>•</span> RETRIEVAL-AUGMENTED GENERATION <span>•</span> KLH ACADEMIC REGULATIONS</footer>
+</main></div>
+<script src="/script.js"></script>
+</body></html>
